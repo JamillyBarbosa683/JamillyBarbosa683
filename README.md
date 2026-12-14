@@ -1,16 +1,36 @@
-## Hi there 👋
+# Olá! Eu sou Jamilly Barbosa 👋💜
 
-<!--
-**JamillyBarbosa683/JamillyBarbosa683** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante do Ensino Médio e participante do Programa Trilhas Inova 3.
 
-Here are some ideas to get you started:
+💻 Estou desenvolvendo meus conhecimentos na área de Desenvolvimento Front-end e aprendendo a criar páginas e aplicações web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologias em estudo
+- HTML
+- CSS
+- JavaScript
+
+### 📂 Meus projetos
+
+**1. Meu primeiro site**
+
+Meu primeiro projeto de desenvolvimento web.
+
+🔗 [Acessar projeto](https://jamillybarbosa683.github.io/Meu-primeiro-projeto/)
+
+**2. Formulário com Validação**
+
+Projeto desenvolvido no Desafio 2 do Programa Trilhas, com formulário de inscrição e validação de informações.
+
+🔗 [Acessar projeto](https://wander3251.github.io/formulario-validacao/)
+
+### 🌐 Meu portfólio
+
+🔗 [Conheça meu portfólio](https://jamillybarbosa683.github.io/Meu-primeiro-projeto/)
+
+### 🎯 Meu objetivo
+
+Continuar aprendendo, desenvolvendo projetos e aprimorando minhas habilidades na área de tecnologia.
+
+---
+
+✨ *Aprendendo, praticando e construindo meu futuro na tecnologia!* 💜
